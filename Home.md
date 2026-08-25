@@ -78,7 +78,6 @@ Once registered, this extension is integrated into a manual process of a Univers
 This extension does not read RPGLE/CLLE/COBOL/C source directly for binding purposes — it reads four flat-file extracts that must be generated **before** analysis, from either:
 
 - a live IBM i system, via the `QSYS2` SQL Services views, or
-- reconstructed from build/binder source (`.CLP`, `.BND`) when no live system access is available.
 
 | Source Type | Required Extension | Mandatory/Optional |
 | --- | --- | --- |
