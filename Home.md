@@ -109,8 +109,6 @@ PROGRAM_LIBRARY;PROGRAM_NAME;BOUND_SERVICE_PROGRAM_LIBRARY;BOUND_SERVICE_PROGRAM
 BINDING_DIRECTORY_LIBRARY;BINDING_DIRECTORY;ENTRY_LIBRARY;ENTRY;ENTRY_TYPE
 ```
 
-> ⚠️ **Folder structure requirement**: the top-level folder each of these four files (and the corresponding source members) is delivered under **must match the `PROGRAM_LIBRARY`/`BINDING_DIRECTORY_LIBRARY` value it declares**. This extension does not attempt to resolve library identity from folder names that disagree with the CSV content — a mismatch is logged as a warning and the CSV-declared library is used as ground truth. See [Known issues](#known-issues).
-
 ## Preprocessing
 
 If extracting from a live system, run the following queries (adjust the library filter as needed) and export each result set as a `;`-delimited flat file with the matching extension above:
@@ -185,7 +183,10 @@ Custom objects will be created in the Analysis Service as follows:
 | containLink | ILE Program / ILE Service Program | ILE Module | `.csv_binding_directory_info` (`ENTRY_TYPE = *MODULE`) | Bind by copy, resolved via a binding directory |
 | callLink | ILE Program / ILE Service Program | ILE Service Program | `.csv_bound_srvpgm_info` | Bind by reference — resolved dynamically at activation time |
 | callLink | ILE Program / ILE Service Program | ILE Service Program | `.csv_binding_directory_info` (`ENTRY_TYPE = *SRVPGM`) | Bind by reference, resolved via a binding directory |
-| referenceLink | ILE Binding Directory | ILE Module / ILE Service Program | `.csv_binding_directory_info` | Build-time symbol resolution list — not itself a runtime dependency |
+| useLink | ILE Binding Directory | ILE Module / ILE Service Program | `.csv_binding_directory_info` | Build-time symbol resolution list — not itself a runtime dependency |
+| matchLink | ILE Module | RPG III/IV Module  |  - |  - |
+| matchLink | ILE Program| RPG III/IV Program  |  - |  - |
+
 
 ## Sample graphical view in Enlighten
 
