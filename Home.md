@@ -189,7 +189,8 @@ Custom objects will be created in the Analysis Service as follows:
 
 ## Sample graphical view in Enlighten
 
-_Add a screenshot of the Enlighten transaction/dependency view once available (e.g. a `CALCMAIN` ILE Program showing containLink to its arithmetic modules and callLink to its bound service program)._
+![AU content](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.ibmi.bind/refs/heads/main/flow.jpg)
+
 
 ## List of quality rules
 
