@@ -69,7 +69,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 # Configuration instructions
 
-Once registered, this extension is integrated into a manual process of a Universal Analysis. No further configuration is required beyond mapping the four required input extensions (see below).
+Define AU by creating User Defined UA Job by Selecting IBMI ILE from the technology list.
 
 # Operation instructions
 
