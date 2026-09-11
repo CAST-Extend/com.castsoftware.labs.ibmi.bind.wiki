@@ -182,7 +182,7 @@ Custom objects will be created in the Analysis Service as follows:
 | containLink | ILE Program / ILE Service Program | ILE Module | `.csv_binding_directory_info` (`ENTRY_TYPE = *MODULE`) | Bind by copy, resolved via a binding directory |
 | callLink | ILE Program / ILE Service Program | ILE Service Program | `.csv_bound_srvpgm_info` | Bind by reference — resolved dynamically at activation time |
 | callLink | ILE Program / ILE Service Program | ILE Service Program | `.csv_binding_directory_info` (`ENTRY_TYPE = *SRVPGM`) | Bind by reference, resolved via a binding directory |
-| useLink | ILE Binding Directory | ILE Module / ILE Service Program | `.csv_binding_directory_info` | Build-time symbol resolution list — not itself a runtime dependency |
+| containLink | ILE Binding Directory | ILE Module / ILE Service Program | `.csv_binding_directory_info` | Build-time symbol resolution list — not itself a runtime dependency |
 | matchLink | ILE Module | RPG III/IV Module  |  - |  - |
 | matchLink | ILE Program| RPG III/IV Program  |  - |  - |
 
@@ -207,4 +207,4 @@ None
 
 ## Version 1.0.0
 
-Initial version created by Labs Community. Supports `.csv_program_info`, `.csv_bound_module_info`, `.csv_bound_srvpgm_info`, and `.csv_binding_directory_info` extracts, producing ILE Program, ILE Service Program, ILE Module, and ILE Binding Directory objects with containLink, callLink, and referenceLink relationships.
+Initial version created by Labs Community
