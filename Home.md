@@ -59,13 +59,23 @@ This extension provides the following support:
 
 This extension is compatible with **all AIP versions 8.3.x**
 
+| CAST AIP Core release |     |
+| --------------------- | --- |
+| CAST Application Intelligence Platform (AIP) 8.3.x   | ✅ | 
+| AIP versions 8.4.x    | ✅ | 
+
 # Supported DBMS servers
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-| CAST AIP release | CSS3 | CSS4 | PG on Linux |
-| --- | --- | --- | --- |
-| All supported releases | ✅ | ✅ | ✅ |
+| CAST AIP release       | CSS3 | CSS4 | PG on Linux |
+| ---------------------- | ---- | ---- | ----------- |
+| All supported releases | ✅  | ✅   | ✅          |
+
+# Supported IBM i versions
+
+The extraction of additional information requires IBM i 7.3 TR7 / 7.4 TR1 or later.
+QSYS2.BINDING_DIRECTORY_INFO requires IBM i 7.4 TR6 / 7.5 or later.
 
 # Configuration instructions
 
