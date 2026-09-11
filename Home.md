@@ -142,12 +142,7 @@ Create manually a **single Analysis Unit** for all the languages and select the 
 
 ## Analysis processing
 
-Analysis is conducted as follows:
-
-- The Universal Analyzer engine runs on the four CSV extracts.
-  * Rows are buffered during the file scan.
-  * Objects and links are created once all four files have been read, so processing order across files does not affect results.
-  * This task produces a log file, important to check.
+Analyze your delivered application source code in console using a User Defined UA Job by Selecting IBMI ILE from the technology list.
 
 ## Checks to be performed upon analysis
 
@@ -156,14 +151,13 @@ As for any analysis, the following checks must be performed in order to ensure c
 - Check the logs described above:
   * Errors should be fixed.
   * Warning messages should be explained or fixed.
-  * Sample potential warning: `Library/folder mismatch: CSV declares library 'X' but file is under folder 'Y'` — indicates the source delivery does not follow the folder==library convention (see [Known issues](#known-issues)). Review before trusting the resulting dependency graph.
 
 - Check Analysis Unit content:
   * Check that the AU content has a reasonable number of ILE Program / ILE Service Program / ILE Module / ILE Binding Directory objects, in line with the source code delivered.
 
 # What results can you expect?
 
-Custom objects will be created in the Analysis Service as follows:
+Custom objects and links will be created in the Analysis Service as follows:
 
 ## List of custom objects
 
