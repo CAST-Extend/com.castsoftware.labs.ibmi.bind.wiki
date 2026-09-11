@@ -57,12 +57,12 @@ This extension provides the following support:
 
 # CAST AIP versions compatibility
 
-This extension is compatible with **all AIP versions 8.3.x**
+This extension is compatible with the following releases :  
 
-| CAST AIP Core release |     |
-| --------------------- | --- |
-| CAST Application Intelligence Platform (AIP) 8.3.x   | ✅ | 
-| AIP versions 8.4.x    | ✅ | 
+| CAST AIP Core release                                | Support    |
+| ---------------------------------------------------- | ---------- |
+| CAST Application Intelligence Platform (AIP) 8.3.x   | ✅        | 
+| CAST Imaging Core 8.4.x                              | ✅        | 
 
 # Supported DBMS servers
 
@@ -74,8 +74,15 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 # Supported IBM i versions
 
-The extraction of additional information requires IBM i 7.3 TR7 / 7.4 TR1 or later.
-QSYS2.BINDING_DIRECTORY_INFO requires IBM i 7.4 TR6 / 7.5 or later.
+The extraction of additional information requires specific release of IBM i:   
+
+| IBM i version                    | Standard support | Enhanced* support|
+|----------------------------------|------------------|------------------|
+| Up to IBM i 7.3                  | ❌               | ❌              |
+| IBM i 7.3 TR7 / 7.4 TR1 or later | ✅               | ❌              |
+| IBM i 7.4 TR6 / 7.5 or later     | ✅               | ✅              |
+
+* QSYS2.BINDING_DIRECTORY_INFO requires IBM i 7.4 TR6 / 7.5 or later.
 
 # Configuration instructions
 
